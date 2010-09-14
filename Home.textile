@@ -1,1 +1,9 @@
 Welcome to the ASP.NET-MVC-PubSubHubbub-Subscriber wiki!
+
+h2. Getting started
+
+The intention of this code is to provide ASP.NET MVC developer with an example of how to subscribe and unsubscribe to a PuSHubbub. The example should be easily usable by others.
+
+To get the Kwwika functionality to work you'll actually need another Kwwika Service application which will eventually also be checked in to GitHub. You'll also need a database and a table in place. The script to create the necessary table in a SQL server database will also be checked in soon. The current usernames/passwords are all for my local environment so they won't work out the box and you'll need to set up the necessary permissions and connection strings.
+
+The way I intend for others to use this is by using dependency injection (using the Castle Windsor) to allow develops to create there own IHubSubscriptionListeners, which are informed of new update notifications, and their own IHubSubscriptionPersistenceService, which is used to store/delete/update information about each subscription.
